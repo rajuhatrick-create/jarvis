@@ -1,0 +1,715 @@
+{
+  "stats": {
+    "total_interactions_learned": 10,
+    "total_entities_extracted": 6,
+    "total_files_scanned": 0,
+    "total_knowledge_entries": 0,
+    "last_scan_time": null
+  },
+  "word_network": {
+    "system": {
+      "associations": {
+        "status": 6.0,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "status": {
+      "associations": {
+        "system": 6.0,
+        "overview": 2.0,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "overview": {
+      "associations": {
+        "status": 2.0,
+        "platform": 2.0,
+        "system": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "platform": {
+      "associations": {
+        "overview": 2.0,
+        "windows": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5,
+        "containerization": 6.0,
+        "teach": 1.0,
+        "docker": 1.5,
+        "remember": 2.0,
+        "got": 0.5,
+        "learned": 0.5
+      },
+      "category": "general"
+    },
+    "windows": {
+      "associations": {
+        "platform": 2.0,
+        "cpu": 2.5,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "cpu": {
+      "associations": {
+        "windows": 2.5,
+        "cpu": 4.0,
+        "usage": 2.5,
+        "system": 1.0,
+        "status": 1.0,
+        "overview": 1.0,
+        "platform": 1.0,
+        "per": 1.0,
+        "core": 1.0,
+        "memory": 1.0,
+        "ram": 1.0,
+        "available": 1.0,
+        "total": 1.0,
+        "disk": 1.0,
+        "free": 2.0,
+        "battery": 1.0,
+        "jarvis": 1.0,
+        "running": 1.0,
+        "operational": 1.0
+      },
+      "category": "general"
+    },
+    "usage": {
+      "associations": {
+        "cpu": 2.5,
+        "per": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "per": {
+      "associations": {
+        "usage": 2.0,
+        "core": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "core": {
+      "associations": {
+        "per": 2.0,
+        "memory": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "memory": {
+      "associations": {
+        "core": 2.0,
+        "ram": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "ram": {
+      "associations": {
+        "memory": 2.0,
+        "available": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "available": {
+      "associations": {
+        "ram": 2.0,
+        "total": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "total": {
+      "associations": {
+        "available": 2.0,
+        "disk": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "disk": {
+      "associations": {
+        "total": 2.0,
+        "free": 2.5,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "battery": 0.5,
+        "jarvis": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "free": {
+      "associations": {
+        "disk": 2.5,
+        "free": 4.0,
+        "battery": 2.5,
+        "system": 1.0,
+        "status": 1.0,
+        "overview": 1.0,
+        "platform": 1.0,
+        "windows": 1.0,
+        "cpu": 2.0,
+        "usage": 1.0,
+        "per": 1.0,
+        "core": 1.0,
+        "memory": 1.0,
+        "ram": 1.0,
+        "available": 1.0,
+        "total": 1.0,
+        "jarvis": 1.0,
+        "running": 1.0,
+        "operational": 1.0
+      },
+      "category": "general"
+    },
+    "battery": {
+      "associations": {
+        "free": 2.5,
+        "jarvis": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "running": 0.5,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "jarvis": {
+      "associations": {
+        "battery": 2.0,
+        "running": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "operational": 0.5
+      },
+      "category": "general"
+    },
+    "running": {
+      "associations": {
+        "jarvis": 2.0,
+        "operational": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5
+      },
+      "category": "general"
+    },
+    "operational": {
+      "associations": {
+        "running": 2.0,
+        "system": 0.5,
+        "status": 0.5,
+        "overview": 0.5,
+        "platform": 0.5,
+        "windows": 0.5,
+        "cpu": 1.0,
+        "usage": 0.5,
+        "per": 0.5,
+        "core": 0.5,
+        "memory": 0.5,
+        "ram": 0.5,
+        "available": 0.5,
+        "total": 0.5,
+        "disk": 0.5,
+        "free": 1.0,
+        "battery": 0.5,
+        "jarvis": 0.5
+      },
+      "category": "general"
+    },
+    "don": {
+      "associations": {
+        "alex": 2.0,
+        "yet": 0.5,
+        "remember": 0.5
+      },
+      "category": "general"
+    },
+    "alex": {
+      "associations": {
+        "don": 2.0,
+        "yet": 2.0,
+        "remember": 0.5
+      },
+      "category": "general"
+    },
+    "yet": {
+      "associations": {
+        "alex": 2.0,
+        "remember": 2.0,
+        "don": 0.5
+      },
+      "category": "general"
+    },
+    "remember": {
+      "associations": {
+        "yet": 2.0,
+        "don": 0.5,
+        "alex": 0.5,
+        "language": 2.0,
+        "got": 1.0,
+        "learned": 1.0,
+        "python": 0.5,
+        "programming": 0.5,
+        "platform": 2.0,
+        "docker": 0.5,
+        "containerization": 0.5
+      },
+      "category": "general"
+    },
+    "teach": {
+      "associations": {
+        "python": 4.0,
+        "programming": 1.0,
+        "language": 1.0,
+        "docker": 4.0,
+        "containerization": 1.0,
+        "platform": 1.0
+      },
+      "category": "general"
+    },
+    "python": {
+      "associations": {
+        "teach": 4.0,
+        "programming": 6.0,
+        "language": 1.5,
+        "learned": 2.0,
+        "got": 0.5,
+        "remember": 0.5
+      },
+      "category": "general"
+    },
+    "programming": {
+      "associations": {
+        "python": 6.0,
+        "language": 6.0,
+        "teach": 1.0,
+        "got": 0.5,
+        "learned": 0.5,
+        "remember": 0.5
+      },
+      "category": "general"
+    },
+    "language": {
+      "associations": {
+        "programming": 6.0,
+        "teach": 1.0,
+        "python": 1.5,
+        "remember": 2.0,
+        "got": 0.5,
+        "learned": 0.5
+      },
+      "category": "general"
+    },
+    "got": {
+      "associations": {
+        "learned": 4.0,
+        "python": 0.5,
+        "programming": 0.5,
+        "language": 0.5,
+        "remember": 1.0,
+        "docker": 0.5,
+        "containerization": 0.5,
+        "platform": 0.5
+      },
+      "category": "general"
+    },
+    "learned": {
+      "associations": {
+        "got": 4.0,
+        "python": 2.0,
+        "programming": 0.5,
+        "language": 0.5,
+        "remember": 1.0,
+        "docker": 2.0,
+        "containerization": 0.5,
+        "platform": 0.5
+      },
+      "category": "general"
+    },
+    "docker": {
+      "associations": {
+        "teach": 4.0,
+        "containerization": 6.0,
+        "platform": 1.5,
+        "learned": 2.0,
+        "got": 0.5,
+        "remember": 0.5
+      },
+      "category": "general"
+    },
+    "containerization": {
+      "associations": {
+        "docker": 6.0,
+        "platform": 6.0,
+        "teach": 1.0,
+        "got": 0.5,
+        "learned": 0.5,
+        "remember": 0.5
+      },
+      "category": "general"
+    },
+    "sister": {
+      "associations": {
+        "sarah": 6.5,
+        "lives": 2.0,
+        "london": 2.0,
+        "person": 2.0
+      },
+      "category": "general"
+    },
+    "sarah": {
+      "associations": {
+        "sister": 6.5,
+        "lives": 9.0,
+        "london": 3.0,
+        "person": 1.0,
+        "sarah": 1.0
+      },
+      "category": "general"
+    },
+    "lives": {
+      "associations": {
+        "sarah": 9.0,
+        "london": 9.0,
+        "sister": 2.0,
+        "person": 1.0,
+        "lives": 1.0
+      },
+      "category": "general"
+    },
+    "london": {
+      "associations": {
+        "lives": 9.0,
+        "sister": 2.0,
+        "sarah": 3.0,
+        "person": 2.5,
+        "london": 1.0
+      },
+      "category": "general"
+    },
+    "person": {
+      "associations": {
+        "london": 2.5,
+        "sister": 2.0,
+        "sarah": 1.0,
+        "lives": 1.0
+      },
+      "category": "general"
+    },
+    "company": {
+      "associations": {
+        "tesla": 7.5,
+        "makes": 2.0,
+        "electric": 3.0,
+        "cars": 4.5,
+        "company": 4.0
+      },
+      "category": "general"
+    },
+    "tesla": {
+      "associations": {
+        "company": 7.5,
+        "makes": 6.5,
+        "electric": 4.5,
+        "cars": 3.0,
+        "tesla": 1.0
+      },
+      "category": "general"
+    },
+    "makes": {
+      "associations": {
+        "tesla": 6.5,
+        "electric": 6.5,
+        "company": 2.0,
+        "cars": 2.0
+      },
+      "category": "general"
+    },
+    "electric": {
+      "associations": {
+        "makes": 6.5,
+        "cars": 9.0,
+        "company": 3.0,
+        "tesla": 4.5,
+        "electric": 1.0
+      },
+      "category": "general"
+    },
+    "cars": {
+      "associations": {
+        "electric": 9.0,
+        "company": 4.5,
+        "tesla": 3.0,
+        "makes": 2.0,
+        "cars": 1.0
+      },
+      "category": "general"
+    }
+  },
+  "entities": {
+    "sarah lives london": {
+      "name": "Sarah lives London",
+      "entity_type": "person",
+      "context": "My sister Sarah lives in London",
+      "mentions": 2,
+      "first_seen": "2026-11-06T22:09:14.650477",
+      "last_seen": "2026-11-06T22:09:14.668488",
+      "related_entities": []
+    },
+    "london": {
+      "name": "London",
+      "entity_type": "place",
+      "context": "My sister Sarah lives in London",
+      "mentions": 2,
+      "first_seen": "2026-11-06T22:09:14.665475",
+      "last_seen": "2026-11-06T22:09:14.668488",
+      "related_entities": []
+    },
+    "tesla electric cars": {
+      "name": "Tesla electric cars",
+      "entity_type": "company",
+      "context": "The company Tesla makes electric cars",
+      "mentions": 2,
+      "first_seen": "2026-11-06T22:09:14.671487",
+      "last_seen": "2026-11-06T22:09:14.672481",
+      "related_entities": []
+    }
+  },
+  "preferences": {}
+}

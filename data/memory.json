@@ -1,0 +1,902 @@
+{
+  "memories": [
+    {
+      "id": "mem_0_1793989304",
+      "patterns": [
+        "explain physics",
+        "physics",
+        "jarvis what is physics",
+        "what is physics",
+        "tell me about physics",
+        "jarvis explain physics"
+      ],
+      "response": "physics: Physics is the scientific study of matter, its fundamental constituents, its motion and behavior through space and time, and the related entities of energy and force. It is one of the most fundamental scientific disciplines. A scientist who specializes in the field of physics is called a physicist.\nPhysics is one of the oldest academic disciplines.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:51:44.246779",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_1_1793989306",
+      "patterns": [
+        "jarvis what is chemistry",
+        "explain chemistry",
+        "tell me about chemistry",
+        "chemistry",
+        "what is chemistry",
+        "jarvis explain chemistry"
+      ],
+      "response": "chemistry: Chemistry is the scientific study of the properties and behavior of matter. It is a physical science within the natural sciences that studies matter: composition, structure, properties, behavior and the changes they undergo during reactions with other substances. Chemistry also addresses the nature of chemical bonds in chemical compounds.\nIn the scope of its subject, chemistry occupies an intermediate position between physics and biology.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:51:46.086836",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_2_1793989308",
+      "patterns": [
+        "jarvis what is biology",
+        "what is biology",
+        "jarvis explain biology",
+        "tell me about biology",
+        "biology",
+        "explain biology"
+      ],
+      "response": "biology: Biology is the scientific study of life and living organisms. It is a broad natural science that encompasses a wide range of fields and unifying principles that explain the structure, function, growth, origin, evolution, and distribution of life. Central to biology are five fundamental themes: the cell as the basic unit of life, genes and heredity as the basis of inheritance, evolution as the driver of biological diversity, energy transformation for sustaining life processes, and homeostasis, the maintenance of internal stability.\nBiology examines life across multiple levels of organization, from molecules and cells to organisms, population, and ecosystems.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:51:48.099505",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_3_1793989310",
+      "patterns": [
+        "tell me about astronomy",
+        "explain astronomy",
+        "astronomy",
+        "jarvis explain astronomy",
+        "jarvis what is astronomy",
+        "what is astronomy"
+      ],
+      "response": "astronomy: Astronomy is a natural science that studies celestial objects and the phenomena that occur in the cosmos. It uses mathematics, physics, and chemistry to explain their origin and their overall evolution. Objects of interest include planets, moons, stars, nebulae, galaxies, meteoroids, asteroids, and comets. Relevant phenomena include supernova explosions, gamma ray bursts, quasars, blazars, pulsars, and cosmic microwave background radiation.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:51:50.116435",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_4_1793989312",
+      "patterns": [
+        "what is geology",
+        "jarvis what is geology",
+        "explain geology",
+        "geology",
+        "jarvis explain geology",
+        "tell me about geology"
+      ],
+      "response": "geology: Geology is a branch of natural science concerned with the Earth and other astronomical bodies, the rocks of which they are composed, and the processes by which they change over time. The name comes from Ancient Greek  \u03b3\u1fc6 (g\u00ea) 'earth' and  \u03bbo\u03b3\u03af\u03b1 (-log\u00eda) 'study of, discourse'. Modern geology significantly overlaps all other Earth sciences, including hydrology. It is integrated with Earth system science and planetary science.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:51:52.167446",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_5_1793989314",
+      "patterns": [
+        "what is quantum mechanics",
+        "explain quantum mechanics",
+        "tell me about mechanics",
+        "quantum mechanics",
+        "tell me about quantum",
+        "what is mechanics",
+        "tell me about quantum mechanics",
+        "what is quantum",
+        "jarvis explain quantum mechanics",
+        "jarvis what is quantum mechanics"
+      ],
+      "response": "quantum mechanics: Quantum mechanics, also known as quantum physics, is the fundamental physical theory that describes the behavior of matter and of light; the behaviors it models typically occur at and below the scale of atoms, and have often been described as counterintuitive. Its concepts and methods have been applied across many disciplines, including quantum chemistry, quantum biology, quantum field theory, quantum technology, and quantum information science.\nQuantum mechanics can describe many systems that classical physics cannot. Classical physics can describe many aspects of nature at an ordinary (macroscopic and (optical) microscopic) scale; however, it is insufficient for describing them at very small submicroscopic (atomic and subatomic) scales.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:51:54.112268",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_6_1793989316",
+      "patterns": [
+        "jarvis what is evolution",
+        "jarvis explain evolution",
+        "what is evolution",
+        "tell me about evolution",
+        "explain evolution",
+        "evolution"
+      ],
+      "response": "evolution: Evolution is the change in the heritable characteristics of biological populations over successive generations. It happens when individuals in a population vary in their genetic characteristics and in the numbers of their surviving offspring. Mutation introduces new genetic variation, and processes such as genetic drift, gene flow, and natural selection result in some genetic variants becoming more or less common over time. Evolution is often defined as a change in the frequency of alleles (the variants of a gene found at a specific locus) in a population.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:51:56.109447",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_7_1793989318",
+      "patterns": [
+        "what is DNA",
+        "jarvis what is DNA",
+        "jarvis explain DNA",
+        "tell me about DNA",
+        "DNA",
+        "explain DNA"
+      ],
+      "response": "DNA: Deoxyribonucleic acid (; DNA) is a polymer composed of two polynucleotide chains that coil around each other to form a double helix. The polymer carries genetic instructions for the development, functioning, growth and reproduction of all known organisms and many viruses. DNA and ribonucleic acid (RNA) are nucleic acids. Alongside proteins, lipids and complex carbohydrates (polysaccharides), nucleic acids are one of the four major types of macromolecules that are essential for all known forms of life.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:51:58.122627",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_8_1793989320",
+      "patterns": [
+        "jarvis explain gravity",
+        "what is gravity",
+        "explain gravity",
+        "jarvis what is gravity",
+        "gravity",
+        "tell me about gravity"
+      ],
+      "response": "gravity: In physics, gravity (from Latin  gravitas 'weight'), also known as gravitation or a gravitational interaction, is a fundamental interaction, which may be described as the force that draws material objects towards each other.\nThe gravitational attraction between clouds of primordial hydrogen and clumps of dark matter in the early universe caused the hydrogen gas to coalesce, eventually condensing and fusing to form stars. At larger scales this resulted in galaxies and clusters, so gravity is a primary driver for the large-scale structures in the universe. Gravity has an infinite range, although its effects become weaker as objects get farther away.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:52:00.106840",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_9_1793989324",
+      "patterns": [
+        "what is hole",
+        "what is black hole",
+        "jarvis what is black hole",
+        "jarvis explain black hole",
+        "explain black hole",
+        "black hole",
+        "tell me about black",
+        "tell me about black hole",
+        "what is black",
+        "tell me about hole"
+      ],
+      "response": "black hole: A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity, which describes gravitation as the curvature of spacetime, predicts that any sufficiently compact mass will form a black hole. The boundary of no escape is called the event horizon. In general relativity, crossing a black hole's event horizon traps an object inside but produces no locally detectable change.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:52:04.116264",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_10_1793989326",
+      "patterns": [
+        "explain neutron star",
+        "tell me about neutron",
+        "tell me about star",
+        "what is neutron",
+        "what is neutron star",
+        "tell me about neutron star",
+        "jarvis what is neutron star",
+        "neutron star",
+        "what is star",
+        "jarvis explain neutron star"
+      ],
+      "response": "neutron star: A neutron star is the gravitationally collapsed core of a massive supergiant star. It results from the supernova explosion of a massive star\u2014combined with gravitational collapse\u2014that compresses the core past white dwarf star density to that of atomic nuclei. Surpassed only by black holes, neutron stars are the second-smallest and second-densest known class of stellar objects. Neutron stars have a radius on the order of 10 kilometers (6 miles) and a mass of about 1.4 solar masses (M\u2609).",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:52:06.167465",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_11_1793989328",
+      "patterns": [
+        "tell me about photosynthesis",
+        "explain photosynthesis",
+        "what is photosynthesis",
+        "jarvis explain photosynthesis",
+        "photosynthesis",
+        "jarvis what is photosynthesis"
+      ],
+      "response": "photosynthesis: Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy\u2014typically from sunlight\u2014into the chemical energy necessary to fuel their metabolism. The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting. Photosynthetic organisms store the converted chemical energy within the bonds of intracellular organic compounds (complex compounds containing carbon), typically carbohydrates like sugars (mainly glucose, fructose and sucrose), starches, phytoglycogen and cellulose. When needing to use this stored energy, an organism's cells then metabolize the organic compounds through cellular respiration.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:52:08.113124",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_12_1793989332",
+      "patterns": [
+        "explain periodic table",
+        "jarvis explain periodic table",
+        "periodic table",
+        "tell me about table",
+        "tell me about periodic",
+        "jarvis what is periodic table",
+        "what is periodic",
+        "tell me about periodic table",
+        "what is table",
+        "what is periodic table"
+      ],
+      "response": "periodic table: The periodic table, also known as the periodic table of the elements, is an ordered arrangement of the chemical elements into rows (\"periods\") and columns (\"groups\"). Elements in the same group tend to show similar chemical characteristics. The table is also divided into four roughly rectangular areas called blocks. The periodic table is an icon of chemistry, although it is also widely used in physics and other sciences.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:52:12.159606",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_13_1793989334",
+      "patterns": [
+        "jarvis what is element",
+        "jarvis explain element",
+        "tell me about element",
+        "element",
+        "explain element",
+        "what is element"
+      ],
+      "response": "element: Element or elements may refer to:",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:52:14.106393",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_14_1793989336",
+      "patterns": [
+        "what is atom",
+        "jarvis what is atom",
+        "jarvis explain atom",
+        "tell me about atom",
+        "explain atom",
+        "atom"
+      ],
+      "response": "atom: Atoms are the basic particles of the chemical elements and the fundamental building blocks of matter. An atom consists of a nucleus of protons and generally neutrons, surrounded by an electromagnetically bound swarm of electrons. The chemical elements are distinguished from each other by the number of protons that are in their atoms. For example, any atom that contains 11 protons is sodium, and any atom that contains 29 protons is copper.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:52:16.128902",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_15_1793989379",
+      "patterns": [
+        "what is human",
+        "what is body",
+        "what is human body",
+        "tell me about human body",
+        "jarvis what is human body",
+        "tell me about human",
+        "tell me about body",
+        "jarvis explain human body",
+        "explain human body",
+        "human body"
+      ],
+      "response": "human body: The human body is composed of many different types of cells that together create tissues and subsequently organs and then organ systems.\nThe external human body consists of a head, hair, neck, torso (which includes the thorax and abdomen), genitals, arms, hands, legs, and feet. The internal human body includes organs, teeth, bones, muscles, tendons, ligaments, blood vessels and blood, lymphatic vessels and lymph.\nThe study of the human body includes anatomy, physiology, histology, and embryology.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:52:59.597644",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_16_1793989381",
+      "patterns": [
+        "what is immune system",
+        "tell me about system",
+        "immune system",
+        "jarvis what is immune system",
+        "tell me about immune system",
+        "what is system",
+        "tell me about immune",
+        "jarvis explain immune system",
+        "explain immune system",
+        "what is immune"
+      ],
+      "response": "immune system: The immune system is a network of biological systems that protects an organism from diseases. It detects and responds to a wide variety of pathogens, such as viruses, bacteria, and parasites, as well as cancer cells and foreign objects, such as wood splinters\u2014distinguishing them from the organism's own healthy tissue. Many species have two major subsystems of the immune system. The innate immune system provides a preconfigured response to broad groups of situations and stimuli.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:53:01.570293",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_17_1793989383",
+      "patterns": [
+        "jarvis what is vaccine",
+        "what is vaccine",
+        "vaccine",
+        "tell me about vaccine",
+        "jarvis explain vaccine",
+        "explain vaccine"
+      ],
+      "response": "vaccine: A vaccine is a biological preparation that provides active acquired immunity to a particular infectious or malignant disease. The safety and effectiveness of vaccines has been widely studied and verified. A vaccine typically contains an agent that resembles a disease-causing microorganism and is often made from weakened or killed forms of the microbe, its toxins, or one of its surface proteins. The agent stimulates the immune system to recognize the agent as a threat, destroy it, and recognize further and destroy any of the microorganisms associated with that agent that it may encounter in the future.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:53:03.587167",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_18_1793989385",
+      "patterns": [
+        "tell me about artificial",
+        "tell me about artificial intelligence",
+        "what is artificial",
+        "artificial intelligence",
+        "jarvis explain artificial intelligence",
+        "what is intelligence",
+        "what is artificial intelligence",
+        "jarvis what is artificial intelligence",
+        "explain artificial intelligence",
+        "tell me about intelligence"
+      ],
+      "response": "artificial intelligence: Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximise their chances of achieving defined goals.\nProminent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos).\nThe traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:53:05.580805",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_19_1793989389",
+      "patterns": [
+        "what is neural",
+        "neural network",
+        "tell me about neural",
+        "tell me about neural network",
+        "jarvis explain neural network",
+        "explain neural network",
+        "tell me about network",
+        "what is network",
+        "what is neural network",
+        "jarvis what is neural network"
+      ],
+      "response": "neural network: A neural network is a group of interconnected units called neurons that send signals to one another. Neurons can be either biological cells or mathematical models. While individual neurons are simple, many of them together in a network can perform complex tasks. There are two main types of neural networks.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:53:09.544601",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_20_1793989706",
+      "patterns": [
+        "explain molecule",
+        "tell me about molecule",
+        "what is molecule",
+        "molecule",
+        "jarvis explain molecule",
+        "jarvis what is molecule"
+      ],
+      "response": "molecule: A molecule is a group of two or more atoms that are held together by attractive forces known as chemical bonds; depending on context, the term may or may not include ions that satisfy this criterion. In quantum physics, organic chemistry, and biochemistry, the distinction from ions is dropped and molecule is often used when referring to polyatomic ions.\nA molecule may be homonuclear, that is, it consists of atoms of one chemical element, e.g. two atoms in the oxygen molecule (O2); or it may be heteronuclear, a chemical compound composed of more than one element, e.g.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:58:26.928342",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_21_1793989708",
+      "patterns": [
+        "what is cell",
+        "cell biology",
+        "jarvis explain cell biology",
+        "tell me about cell",
+        "what is cell biology",
+        "jarvis what is cell biology",
+        "explain cell biology",
+        "what is biology",
+        "tell me about cell biology",
+        "tell me about biology"
+      ],
+      "response": "cell biology: Cell biology, cellular biology, or cytology, is the branch of biology that studies the structure, function, and behavior of the cells. All organisms are made of cells. A cell is the basic unit of life that is responsible for the living and functioning of an organism. Cell biology encompasses both prokaryotic and eukaryotic cells, with subtopics including the study of cell metabolism, cell communication, cell cycle, biochemistry, and cell composition.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:58:28.970329",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_22_1793989710",
+      "patterns": [
+        "jarvis explain neuron",
+        "neuron",
+        "tell me about neuron",
+        "jarvis what is neuron",
+        "what is neuron",
+        "explain neuron"
+      ],
+      "response": "neuron: A neuron (American English), neurone (British English), or nerve cell, is an electrically excitable cell that communicates with other cells by firing electric signals called action potentials. Neurons form neural networks in the nervous system, predominantly within the brain and spinal cord of the central nervous system. Neurons receive and conduct impulses, communicating with other cells via synapses. These are specialized connections that commonly use minute amounts of chemical neurotransmitters to pass the electric signal from the presynaptic neuron to the target cell through the synaptic gap.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:58:30.937243",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_23_1793989712",
+      "patterns": [
+        "jarvis explain brain",
+        "brain",
+        "explain brain",
+        "what is brain",
+        "jarvis what is brain",
+        "tell me about brain"
+      ],
+      "response": "brain: The brain is an organ that serves as the center of the nervous system in all vertebrate and most invertebrate animals. It consists of nervous tissue and is typically located in the head (cephalization), usually near organs for special senses such as vision, hearing, and olfaction. Being the most specialized organ, it is responsible for receiving information from the sensory nervous system, processing that information (thought, cognition, and intelligence) and the coordination of motor control (muscle activity) and the endocrine system.\nWhile invertebrate brains arise from paired segmental ganglia (each of which is only responsible for the respective body segment) of the ventral nerve cord, vertebrate brains develop axially from the midline dorsal nerve cord as a vesicular enlargement at the rostral end of the neural tube, with centralized control over all body segments.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:58:32.944639",
+      "last_used": "",
+      "category": "internet_science"
+    },
+    {
+      "id": "mem_24_1793989717",
+      "patterns": [
+        "what is blockchain",
+        "jarvis what is blockchain",
+        "explain blockchain",
+        "jarvis explain blockchain",
+        "tell me about blockchain",
+        "blockchain"
+      ],
+      "response": "blockchain: A blockchain is a distributed ledger with growing lists of records (blocks) that are securely linked together via cryptographic hashes. Each block contains a cryptographic hash of the previous block, a timestamp, and transaction data (generally represented as a Merkle tree, where data nodes are represented by leaves). Since each block contains information about the previous block, they effectively form a chain (viz. a linked list data structure), with each additional block linking to the ones before it.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:58:37.021191",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_25_1793989719",
+      "patterns": [
+        "explain cryptocurrency",
+        "tell me about cryptocurrency",
+        "jarvis what is cryptocurrency",
+        "cryptocurrency",
+        "what is cryptocurrency",
+        "jarvis explain cryptocurrency"
+      ],
+      "response": "cryptocurrency: Cryptocurrency is a type of digital asset that uses distributed ledger, or blockchain, technology to enable a secure transaction.\nIndividual coin ownership records are stored in a digital ledger or blockchain, which is a computerized database that uses a consensus mechanism to secure transaction records, control the creation of additional coins, and verify the transfer of coin ownership. The two most common consensus mechanisms are proof of work and proof of stake. Despite the name, which has come to describe many of the fungible blockchain tokens that have been created, cryptocurrencies are not considered to be currencies in the traditional sense, and varying legal treatments have been applied to them in various jurisdictions, including classification as commodities, securities, and currencies.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:58:39.129322",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_26_1793989720",
+      "patterns": [
+        "what is computing",
+        "tell me about quantum",
+        "jarvis explain quantum computing",
+        "quantum computing",
+        "jarvis what is quantum computing",
+        "what is quantum computing",
+        "tell me about computing",
+        "what is quantum",
+        "tell me about quantum computing",
+        "explain quantum computing"
+      ],
+      "response": "quantum computing: A quantum computer is a computer that represents and processes information using quantum states. Quantum computations exploit phenomena such as superposition, interference, and entanglement. Quantum computers have the potential to complete some calculations exponentially faster than classical computers. For example, a large-scale quantum computer could break widely used encryption schemes and aid physicists in performing physical simulations.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-06T23:58:40.981139",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_27_1793989874",
+      "patterns": [
+        "jarvis explain computer network",
+        "explain computer network",
+        "what is computer",
+        "what is network",
+        "jarvis what is computer network",
+        "tell me about computer network",
+        "computer network",
+        "what is computer network",
+        "tell me about network",
+        "tell me about computer"
+      ],
+      "response": "computer network: In computer science, computer engineering, and telecommunications, a network is a group of communicating computers and peripherals called  hosts, which communicate data to other hosts via communication protocols, as facilitated by networking hardware.\nWithin a computer network, hosts are identified by network addresses, which allow networking hardware to locate and identify hosts. Hosts may also have hostnames, memorable labels for the host nodes, which can be mapped to a network address using a hosts file or a name server such as Domain Name Service. The physical medium that supports information exchange includes wired media like copper cables, optical fibers, and wireless radio-frequency media.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:01:14.717647",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_28_1793989875",
+      "patterns": [
+        "what is operating system",
+        "tell me about system",
+        "jarvis explain operating system",
+        "tell me about operating",
+        "operating system",
+        "jarvis what is operating system",
+        "explain operating system",
+        "what is operating",
+        "tell me about operating system",
+        "what is system"
+      ],
+      "response": "operating system: An operating system (OS) is system software that manages computer hardware and software resources, and provides common services for computer programs.\nTime-sharing operating systems schedule tasks for efficient use of the system and may also include accounting software for cost allocation of processor time, mass storage, peripherals, and other resources.\nFor hardware functions such as input and output and memory allocation, the operating system acts as an intermediary between programs and the computer hardware, although the application code is usually executed directly by the hardware and frequently makes system calls to an OS function or is interrupted by it. Operating systems are found on many devices that contain a computer \u2013 from cellular phones and video game consoles to web servers and supercomputers.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:01:15.889023",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_29_1793989877",
+      "patterns": [
+        "jarvis what is database",
+        "explain database",
+        "database",
+        "what is database",
+        "tell me about database",
+        "jarvis explain database"
+      ],
+      "response": "database: In computing, a database is an organized collection of data or a type of data store based on the use of a database management system (DBMS), the software that interacts with end users, applications, and the database itself to capture and analyze the data. The DBMS additionally encompasses the core facilities provided to administer the database. The sum total of the database, the DBMS and the associated applications can be referred to as a database system. Often the term \"database\" is also used loosely to refer to any of the DBMS, the database system or an application associated with the database.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:01:17.802705",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_30_1793989879",
+      "patterns": [
+        "what is algorithm",
+        "jarvis what is algorithm",
+        "tell me about algorithm",
+        "explain algorithm",
+        "algorithm",
+        "jarvis explain algorithm"
+      ],
+      "response": "algorithm: In mathematics and computer science, an algorithm ( ) is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation. Algorithms are used as specifications for performing calculations and data processing. More advanced algorithms can use conditionals to divert the code execution through various routes (referred to as automated decision-making) and deduce valid inferences (referred to as automated reasoning), achieving automation eventually. Using human characteristics as descriptors of machines in metaphorical ways was already practiced by Alan Turing with terms such as \"memory\", \"search\" and \"stimulus\".",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:01:19.826521",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_31_1793989881",
+      "patterns": [
+        "explain data structure",
+        "tell me about data",
+        "tell me about structure",
+        "jarvis what is data structure",
+        "data structure",
+        "what is structure",
+        "jarvis explain data structure",
+        "what is data structure",
+        "what is data",
+        "tell me about data structure"
+      ],
+      "response": "data structure: In computer science, a data structure is a way to organize and store data that is usually chosen for efficient access to data. More precisely, a data structure is the physical implementation of a data type, including specifications of the data organization and storage format, as well as functions or operations for working with this data. Data structures are closely related to abstract data types (ADTs). The data structure describes the representation of data in memory and how operations are carried out, while the ADT describes the logical form or algebraic structure of the data type\u2014what operations are allowed and what results they produce\u2014without describing how those operations are implemented.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:01:21.857955",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_32_1793989883",
+      "patterns": [
+        "tell me about compiler",
+        "explain compiler",
+        "compiler",
+        "jarvis what is compiler",
+        "what is compiler",
+        "jarvis explain compiler"
+      ],
+      "response": "compiler: In computing, a compiler is software that translates computer code written in one programming language (the source language) into another language (the target language). The name \"compiler\" is primarily used for programs that translate source code from a high-level programming language to a low-level programming language (e.g., assembly language, object code, or machine code) to create an executable program.\nThere are many different types of compilers which produce output in different useful forms. A cross-compiler produces code for a different central processing unit (CPU) or operating system than the one on which the cross-compiler itself runs.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:01:23.863432",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_33_1793989885",
+      "patterns": [
+        "tell me about programming",
+        "what is programming",
+        "what is programming language",
+        "what is language",
+        "explain programming language",
+        "tell me about language",
+        "programming language",
+        "tell me about programming language",
+        "jarvis what is programming language",
+        "jarvis explain programming language"
+      ],
+      "response": "programming language: A programming language is a formal language designed to express computations, typically supporting the specification of software both for humans and for computers.\nExecution of a program requires an implementation. There are two main approaches for implementing a programming language \u2013 compilation, where programs are translated ahead-of-time to machine code, and interpretation, where programs are directly executed. In addition to these two extremes, some implementations use hybrid approaches such as just-in-time compilation and bytecode interpreters.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:01:25.855357",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_34_1793989889",
+      "patterns": [
+        "jarvis explain JavaScript",
+        "JavaScript",
+        "tell me about JavaScript",
+        "jarvis what is JavaScript",
+        "what is javascript",
+        "explain JavaScript",
+        "what is JavaScript",
+        "tell me about javascript"
+      ],
+      "response": "JavaScript: JavaScript (JS) is a programming language and core technology of the Web, alongside HTML and CSS. Created by Brendan Eich in 1995, it is maintained by Ecma International's TC39 technical committee, with related Web APIs maintained by W3C and WHATWG. In 2025, JavaScript was the most widely used programming language on GitHub. However, TypeScript, a statically typed superset of JavaScript that is stricter about types, overtook JavaScript on GitHub by August 2025. \nWeb browsers have a dedicated JavaScript engine that executes the client code. These engines are also utilized in some servers and a variety of apps.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:01:29.845882",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_35_1793989920",
+      "patterns": [
+        "jarvis learning status",
+        "what is learning status?",
+        "learning status",
+        "tell me about learning status"
+      ],
+      "response": "Internet Learning Status:\n  Enabled: Yes\n  Topics learned: 35\n  Currently learning: Yes\n  Can learn now: Already learning\n  Total sessions: 2\n  Total facts learned: 20",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:02:00.946721",
+      "last_used": "",
+      "category": "conversation"
+    },
+    {
+      "id": "mem_36_1793989926",
+      "patterns": [
+        "explain encryption",
+        "jarvis explain encryption",
+        "what is encryption",
+        "encryption",
+        "tell me about encryption",
+        "jarvis what is encryption"
+      ],
+      "response": "encryption: In cryptography, encryption is the process of transforming information in a way that, ideally, only authorized parties can decode. This process converts the original representation of the information, known as plaintext, into an alternative form known as ciphertext. Encryption does not itself prevent interference but denies the intelligible content to a would-be interceptor.\nFor technical reasons, an encryption scheme usually uses a pseudo-random encryption key generated by an algorithm.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:02:06.959927",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_37_1793989928",
+      "patterns": [
+        "what is API",
+        "tell me about API",
+        "explain API",
+        "API",
+        "jarvis what is API",
+        "jarvis explain API"
+      ],
+      "response": "API: An application programming interface (API) is a connection between computers or between computer programs. It is a type of software interface, offering a service to other pieces of software. A document or standard that describes how to build such a connection or interface is called an API specification. A computer system that meets this standard is said to implement or expose an API. The term API may refer either to the specification or to the implementation.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:02:08.960765",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_38_1793989930",
+      "patterns": [
+        "explain ancient Egypt",
+        "ancient Egypt",
+        "tell me about egypt",
+        "tell me about ancient Egypt",
+        "jarvis explain ancient Egypt",
+        "tell me about ancient",
+        "jarvis what is ancient Egypt",
+        "what is ancient",
+        "what is ancient Egypt",
+        "what is egypt"
+      ],
+      "response": "ancient Egypt: Ancient Egypt was a cradle of civilization concentrated along the lower reaches of the Nile River in the eastern part of North Africa. It emerged from prehistoric Egypt around 3150 BC (according to conventional Egyptian chronology), when Upper and Lower Egypt were united by Menes, who is believed by the majority of Egyptologists to have been the same person as Narmer. The history of ancient Egypt unfolded as a series of stable kingdoms interspersed by the \"Intermediate Periods\" of relative instability. These stable kingdoms existed in one of three periods: the Old Kingdom of the Early Bronze Age; the Middle Kingdom of the Middle Bronze Age; or the New Kingdom of the Late Bronze Age.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:02:10.955702",
+      "last_used": "",
+      "category": "internet_history"
+    },
+    {
+      "id": "mem_39_1793989933",
+      "patterns": [
+        "explain Roman Empire",
+        "tell me about Roman Empire",
+        "what is empire",
+        "jarvis what is Roman Empire",
+        "tell me about roman",
+        "what is Roman Empire",
+        "jarvis explain Roman Empire",
+        "tell me about empire",
+        "Roman Empire",
+        "what is roman"
+      ],
+      "response": "Roman Empire: The Roman Empire was a state that dominated the Mediterranean and much of Europe, Western Asia, and North Africa during the classical period. The Roman Republic had previously conquered most of these territories, which later came under permanent single-person rule following Octavian's rise to power and the establishment of the Augustan Principate in 27 BC. By the late 3rd century AD, the empire had been divided many times. The Western Roman Empire collapsed in 476 AD, whereas the Eastern Roman Empire (also known as the Byzantine Empire) persisted until the fall of Constantinople in 1453.\nBy 100 BC, the city of Rome had expanded its rule from the Italian peninsula to most of the Mediterranean and beyond.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:02:13.093604",
+      "last_used": "",
+      "category": "internet_history"
+    },
+    {
+      "id": "mem_40_1793989934",
+      "patterns": [
+        "what is Middle Ages",
+        "jarvis explain Middle Ages",
+        "tell me about middle",
+        "tell me about ages",
+        "what is middle",
+        "explain Middle Ages",
+        "Middle Ages",
+        "what is ages",
+        "jarvis what is Middle Ages",
+        "tell me about Middle Ages"
+      ],
+      "response": "Middle Ages: In the history of Europe, the Middle Ages or medieval period lasted approximately from the 5th to late 15th centuries, comparable with the post-classical period of global history. The medieval period is the middle epoch of the three traditional divisions of Western history: classical antiquity, the medieval period, and the modern period. The medieval period is itself subdivided into the Early, High, and Late Middle Ages. \nThe Middle Ages began with the fall of the Western Roman Empire and transitioned into the Modern age during the Renaissance, the Reformation, the European wars of religion, and the Age of Discovery.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:02:14.979991",
+      "last_used": "",
+      "category": "internet_history"
+    },
+    {
+      "id": "mem_41_1793990001",
+      "patterns": [
+        "what is robotics",
+        "jarvis explain robotics",
+        "tell me about robotics",
+        "jarvis what is robotics",
+        "robotics",
+        "explain robotics"
+      ],
+      "response": "robotics: Robotics is the interdisciplinary study and practice of the design, construction, operation, and use of robots. A roboticist is someone who specializes in robotics. Robotics usually combines four aspects of design work: a power source (e.g. a battery), mechanical construction, a control system (electrical circuits), and software (run by remote control or artificial intelligence).",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:03:21.894337",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_42_1793990003",
+      "patterns": [
+        "what is internet",
+        "explain internet",
+        "jarvis explain internet",
+        "tell me about internet",
+        "internet",
+        "jarvis what is internet"
+      ],
+      "response": "internet: The Internet (or internet) is the global system of interconnected computer networks that uses the Internet protocol suite (TCP/IP) to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies. The Internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing.\nMost traditional communication media, including telephone, radio, television, paper mail, newspapers, and print publishing, have been transformed by the Internet, giving rise to new media such as email, online music, digital newspapers, news aggregators, and audio and video streaming websites.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:03:23.915113",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_43_1793990011",
+      "patterns": [
+        "Rust programming",
+        "tell me about Rust programming",
+        "jarvis what is Rust programming",
+        "explain Rust programming",
+        "tell me about programming",
+        "what is programming",
+        "jarvis explain Rust programming",
+        "what is rust",
+        "tell me about rust",
+        "what is Rust programming"
+      ],
+      "response": "Rust programming: Rust is a general-purpose programming language that emphasizes performance, type safety, concurrency, and memory safety. Rust supports multiple programming paradigms. It was influenced by ideas from functional programming, including immutability, higher-order functions, algebraic data types, and pattern matching. Rust also provides structs, enums, traits, and methods as alternatives to traditional object-oriented programming, without relying on classes or inheritance.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:03:31.892945",
+      "last_used": "",
+      "category": "internet_technology"
+    },
+    {
+      "id": "mem_44_1793990013",
+      "patterns": [
+        "jarvis what is WebAssembly",
+        "explain WebAssembly",
+        "WebAssembly",
+        "tell me about webassembly",
+        "tell me about WebAssembly",
+        "what is webassembly",
+        "what is WebAssembly",
+        "jarvis explain WebAssembly"
+      ],
+      "response": "WebAssembly: WebAssembly (Wasm) defines a portable binary code format and a corresponding text format for executable programs and software interfaces for facilitating communication between such programs and their host environment.\nThe main goal of WebAssembly is to facilitate high-performance applications on web pages, but it is also designed to be usable in non-web environments. It is an open standard intended to support any language on any operating system, and in practice many of the most popular languages already have at least some level of support.\nAnnounced in 2015 (2015) and first released in March 2017 (2017-03), WebAssembly became a World Wide Web Consortium (W3C) recommendation on 5 December 2019 and it received the Programming Languages Software Award from the Association for Computing Machinery (ACM) SIGPLAN in 2021.",
+      "intent": "",
+      "success_count": 0,
+      "failure_count": 0,
+      "created_at": "2026-11-07T00:03:33.910600",
+      "last_used": "",
+      "category": "internet_technology"
+    }
+  ],
+  "stats": {
+    "total_memories": 45,
+    "total_patterns": 344,
+    "total_successes": 0,
+    "total_failures": 0,
+    "accuracy": 0,
+    "categories": {
+      "internet_science": 22,
+      "internet_technology": 19,
+      "conversation": 1,
+      "internet_history": 3
+    },
+    "memory_usage": "45/500"
+  }
+}
